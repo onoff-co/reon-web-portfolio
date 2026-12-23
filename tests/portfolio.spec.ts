@@ -16,7 +16,7 @@ for (const width of [390, 820, 1440]) {
     await expect(page.locator('main > section')).toHaveCount(8)
     await expect(page.locator('.stage-img img.on, .step-ph img').first()).toHaveJSProperty('complete', true)
     const image = page.locator('.hero .poster')
-    await expect(image).toHaveAttribute('src', '/onoff-portfolio/reon/assets/hero_poster.jpg')
+    await expect(image).toHaveAttribute('src', new URL('assets/hero_poster.jpg', baseURL).pathname)
     await expect.poll(() => image.evaluate((node: HTMLImageElement) => node.naturalWidth)).toBeGreaterThan(0)
     expect(await page.locator('html').evaluate((node) => node.scrollWidth)).toBe(width)
     expect(errors).toEqual([])

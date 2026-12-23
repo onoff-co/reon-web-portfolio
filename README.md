@@ -14,7 +14,7 @@ npm run preview
 npm test
 ```
 
-개발 화면은 `http://localhost:5173/`, 빌드 미리보기는 `http://localhost:4173/onoff-portfolio/reon/`입니다. 브라우저 테스트는 빌드 후 실행하며, 설치된 Chrome과 4174번 포트의 테스트 서버를 사용합니다.
+개발 화면은 `http://localhost:5173/`, 빌드 미리보기는 `http://localhost:4173/reon-web-portfolio/`입니다. 브라우저 테스트는 빌드 후 실행하며, 설치된 Chrome과 4174번 포트의 테스트 서버를 사용합니다.
 
 ## 파일 구조
 
@@ -25,6 +25,6 @@ npm test
 
 ## GitHub Pages
 
-ON&OFF 공개 저장소의 `reon/`에 위치합니다. 저장소 루트의 `.github/workflows/pages.yml`은 기존 스튜디오 사이트와 REON을 별도로 빌드하고, REON의 결과물을 최종 배포의 `dist/reon/`에 담습니다. `main` 브랜치에 푸시하면 두 사이트가 같은 GitHub Pages에서 배포됩니다.
+`main` 브랜치에 푸시하면 [GitHub Actions](https://github.com/onoff-co/reon-web-portfolio/actions/workflows/pages.yml)가 의존성, 린트, 타입, 빌드와 Chrome 테스트를 확인한 뒤 `dist/`를 GitHub Pages에 배포합니다. 풀 리퀘스트에서는 검증만 실행합니다.
 
-[REON 배포 주소](https://onoff-co.github.io/onoff-portfolio/reon/)
+[REON 배포 주소](https://onoff-co.github.io/reon-web-portfolio/)

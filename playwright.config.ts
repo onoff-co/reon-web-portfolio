@@ -1,6 +1,6 @@
 import { defineConfig } from '@playwright/test'
 
-const baseURL = 'http://127.0.0.1:4174/onoff-portfolio/reon/'
+const baseURL = 'http://127.0.0.1:4174/reon-web-portfolio/'
 
 export default defineConfig({
   testDir: './tests',
